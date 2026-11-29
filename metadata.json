@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Gemini-powered daily job search automation, multi-agent resume tailoring, and Vercel deployment workspace inspired by ai-job-search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
